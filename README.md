@@ -136,46 +136,58 @@ image_rgb = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
 ## Output:
 
 ## original image
-- <img width="650" height="373" alt="image" src="https://github.com/user-attachments/assets/00b600c7-e17f-4326-ae63-92540e131151" />
+<img width="551" height="325" alt="image" src="https://github.com/user-attachments/assets/36b3a4a4-3c3a-4430-99cd-a41dd946720a" />
+
 
 ## Image with Line
-<img width="605" height="366" alt="image" src="https://github.com/user-attachments/assets/d11ed377-a61b-4f9a-b029-d2eae60a829f" />
+<img width="623" height="321" alt="image" src="https://github.com/user-attachments/assets/5ed86bb4-b1a2-499e-972b-d66549941ac4" />
+
 
 ## Image with Circle
-<img width="772" height="363" alt="image" src="https://github.com/user-attachments/assets/5febc3a7-9412-4525-86dd-4fa6ad8feb35" />
+<img width="575" height="336" alt="image" src="https://github.com/user-attachments/assets/1daa9366-34f3-4745-a4ab-79777771f611" />
+
 
 ## Image with Rectangle
-<img width="610" height="363" alt="image" src="https://github.com/user-attachments/assets/215f92a4-e492-49e3-aa93-08f0dbfa65d6" />
+<img width="586" height="328" alt="image" src="https://github.com/user-attachments/assets/b1b08897-84b7-4cde-9c93-ad86885fbe1f" />
+
 
 ## Image with Text
-<img width="585" height="368" alt="image" src="https://github.com/user-attachments/assets/d11437ab-182c-4f67-9564-76b7ba91d569" />
+<img width="602" height="327" alt="image" src="https://github.com/user-attachments/assets/5160342a-0eb2-48a2-86c8-a2f7c5ae9ee2" />
 
 ## Original RGB Image
-<img width="625" height="337" alt="image" src="https://github.com/user-attachments/assets/0c7a15cf-f2a2-4b1f-a9a4-e3c4ea18eab1" />
+<img width="617" height="325" alt="image" src="https://github.com/user-attachments/assets/b89afb2d-3612-47f1-bad7-948858152ec5" />
+
 
 ## HSV Image
-<img width="620" height="353" alt="image" src="https://github.com/user-attachments/assets/d046e489-32f4-480f-a672-26cd14a34033" />
+<img width="582" height="330" alt="image" src="https://github.com/user-attachments/assets/5c3f0876-6235-4a78-9c96-0a5a126ac306" />
+
 
 ## Grayscale Image
-<img width="593" height="362" alt="image" src="https://github.com/user-attachments/assets/32491383-3787-47b9-8946-58a1b3b540f1" />
+<img width="572" height="318" alt="image" src="https://github.com/user-attachments/assets/2ab5fd5b-41f9-47ca-a823-2c4194d7b40f" />
+
 
 ## HSV to RGB Image
-<img width="598" height="397" alt="image" src="https://github.com/user-attachments/assets/00a335ab-5e57-45b9-9fb2-34132377fa3c" />
+<img width="547" height="315" alt="image" src="https://github.com/user-attachments/assets/b257c5cd-5ad3-4772-91b5-52d89b76fecb" />
+
 
 ## Image with 300x300 White Block
-<img width="572" height="352" alt="image" src="https://github.com/user-attachments/assets/69f0f494-c944-4a7d-82b9-71865ad7c35b" />
+<img width="603" height="322" alt="image" src="https://github.com/user-attachments/assets/eb449dc6-6ed2-4f28-8f3f-43ebc8bea140" />
+
 
 ## Resized Image (Half Size)
-<img width="630" height="462" alt="image" src="https://github.com/user-attachments/assets/8ccbad8c-264f-4cdb-a4ad-788b2d3dfd32" />
+<img width="605" height="417" alt="image" src="https://github.com/user-attachments/assets/6302c050-e158-4b2a-828a-2317df350335" />
+
 
 ## Cropped Region of Interest (ROI)
-<img width="443" height="461" alt="image" src="https://github.com/user-attachments/assets/ec626a0b-9d89-487f-8833-aabf1394f45d" />
+<img width="436" height="412" alt="image" src="https://github.com/user-attachments/assets/490231a2-b267-4b7d-b52d-7d052c8b3e56" />
+
 
 ## Flipped Horizontally
-<img width="576" height="357" alt="image" src="https://github.com/user-attachments/assets/50fbc331-5e80-4d8b-a42f-8f25e2d6b78e" />
+<img width="537" height="325" alt="image" src="https://github.com/user-attachments/assets/6e58e9d2-6ccd-4380-a155-b87fef4d1b2a" />
 
 ## Flipped Vertically
-<img width="582" height="345" alt="image" src="https://github.com/user-attachments/assets/28f13c57-27d4-47fc-83a9-76e867bd6a95" />
+<img width="618" height="321" alt="image" src="https://github.com/user-attachments/assets/19132250-a750-486a-96a2-7647a8dc4ea9" />
+
 
 
 ## Result:
